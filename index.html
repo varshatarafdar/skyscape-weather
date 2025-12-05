@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌤️ SkyScape Weather</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="background"></div>
+
+    <div class="container">
+      <header class="glass">
+        <h1>🌤️ SkyScape Weather</h1>
+        <p class="subtitle">Your Weather, Your Mood</p>
+        <div class="clock" id="clock">00:00:00</div>
+        <div class="search-bar">
+          <input type="text" id="cityInput" placeholder="Enter city name..." />
+          <button id="getWeatherBtn">Get Weather</button>
+        </div>
+      </header>
+
+      <section class="weather-display glass">
+        <div id="weatherIcon" class="weather-icon">☀️</div>
+        <h2 id="cityName">Raipur</h2>
+        <p id="temperature">--°C</p>
+        <p id="condition">--</p>
+        <div class="weather-details">
+          <p>🌡️ Feels Like: <span id="feels_like">--</span>°C</p>
+          <p>💧 Humidity: <span id="humidity">--</span>%</p>
+          <p>💨 Wind: <span id="wind">--</span> km/h</p>
+          <p>🌅 Sunrise: <span id="sunrise">--</span></p>
+          <p>🌇 Sunset: <span id="sunset">--</span></p>
+        </div>
+      </section>
+
+      <section class="forecast-section glass">
+        <h3>📆 5-Day Forecast</h3>
+        <div id="forecast" class="forecast"></div>
+      </section>
+
+      <section class="quote-section glass">
+        <p id="quote">"Weathering every storm brings a brighter day."</p>
+        <button id="newQuoteBtn">New Quote 🌈</button>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
